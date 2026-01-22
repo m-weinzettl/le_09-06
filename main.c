@@ -7,6 +7,7 @@ int main() {
 	int count = 0;
 
 	show_menu(liste, &count);
+	printf("test");
 
 	return 0;
 }
